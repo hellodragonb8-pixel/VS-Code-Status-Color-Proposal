@@ -2,6 +2,10 @@
 
 21 status icons, 5 colors: how VS Code could pair icons with color, so people can see what's going on at a glance.
 
+**[View the page](https://dragonb8-pixel.github.io/status-icon-proposal/)**
+
+![Five columns of status icons: Information in blue, Warning in yellow, Error in red, Success in green and Neutral in gray](preview.png)
+
 ## The colors
 
 | Category | Use it for | Light | Dark |
