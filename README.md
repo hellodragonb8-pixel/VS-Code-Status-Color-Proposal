@@ -12,8 +12,5 @@
 | Success | It worked, or is healthy | `#198038` | `#42BE65` |
 | Neutral | Stopped, skipped or waiting to start | `#59636E` | `#9198A1` |
 
-## Open it yourself
-
-Download `index.html` and open it in a browser. The whole page is in that one file, so there's nothing to install or build.
 
 
