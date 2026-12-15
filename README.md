@@ -4,7 +4,8 @@
 
 **[View the page](https://hellodragonb8-pixel.github.io/VS-Code-Status-Icon-Proposal/)**
 
-![Five columns of status icons: Active in blue, Warning in yellow, Error in red, Success in green and Informational in gray](preview.png)
+<img width="2416" height="852" alt="preview" src="https://github.com/user-attachments/assets/89f73a9b-5cac-4dbe-b634-80b08c81b675" />
+Five columns of status icons: Active in blue, Warning in yellow, Error in red, Success in green and Informational in gray.
 
 ## The colors
 
