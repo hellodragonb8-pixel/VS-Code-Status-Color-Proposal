@@ -1,0 +1,1 @@
+# VS-Code-Status-Icon-Proposal
