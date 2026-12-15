@@ -2,12 +2,6 @@
 
 21 status icons, 5 colors: how VS Code could pair icons with color, so people can see what's going on at a glance.
 
-**[View the page](https://dragonb8-pixel.github.io/status-icon-proposal/)**
-
-![Five columns of status icons: Information in blue, Warning in yellow, Error in red, Success in green and Neutral in gray](preview.png)
-
-This is a proposal. VS Code doesn't work this way today.
-
 ## The colors
 
 | Category | Use it for | Light | Dark |
@@ -22,10 +16,4 @@ This is a proposal. VS Code doesn't work this way today.
 
 Download `index.html` and open it in a browser. The whole page is in that one file, so there's nothing to install or build.
 
-## Credits
-
-- **Icons:** [Codicons](https://github.com/microsoft/vscode-codicons) by Microsoft, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Recolored here.
-- **Colors:** blue and neutral are from [GitHub Primer](https://primer.style). Red, green and the dark theme's yellow are from [IBM Carbon](https://carbondesignsystem.com). The light theme's orange was made for this proposal.
-- **The three tests:** adapted from [Nielsen Norman Group's traits for indicators](https://www.nngroup.com/articles/indicators-validations-notifications/).
-- **Fonts:** [Schibsted Grotesk](https://fonts.google.com/specimen/Schibsted+Grotesk) and [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono), loaded from Google Fonts.
 
