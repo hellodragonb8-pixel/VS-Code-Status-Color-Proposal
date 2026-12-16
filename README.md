@@ -6,7 +6,9 @@ Related: [microsoft/vscode#353215](https://github.com/microsoft/vscode/pull/3532
 
 **[View the page](https://hellodragonb8-pixel.github.io/VS-Code-Status-Icon-Proposal/)**
 
-<img width="2416" height="852" alt="preview" src="https://github.com/user-attachments/assets/89f73a9b-5cac-4dbe-b634-80b08c81b675" />
+<img width="2416" height="852" alt="preview" src="https://github.com/user-attachments/assets/f0782315-f4a9-4029-9ce1-48ff5e959348" />
+<img width="2416" height="852" alt="proposal-light (1)" src="https://github.com/user-attachments/assets/751e7a67-02fc-4033-b079-9045349aefa2" />
+
 Five columns of status icons: Active in blue, Warning in yellow, Error in red, Success in green and Informational in gray.
 
 ## The colors
@@ -14,7 +16,7 @@ Five columns of status icons: Active in blue, Warning in yellow, Error in red, S
 | Category | Use it for | Light | Dark |
 | --- | --- | --- | --- |
 | Active | New, or happening now | `#0969DA` | `#4493F8` |
-| Warning | Can't move forward yet, or at risk | `#C15A03` | `#F1C21B` |
+| Warning | Can't move forward yet, or at risk | `#BC4B09` | `#F98845` |
 | Error | It didn't work | `#DA1E28` | `#FA4D56` |
 | Success | It worked, or is healthy | `#198038` | `#42BE65` |
 | Informational | Stopped, skipped or waiting to start | `#59636E` | `#9198A1` |
