@@ -2,6 +2,8 @@
 
 21 status icons, 5 colors: how VS Code could pair icons with color, so people can see what's going on at a glance.
 
+Related: [microsoft/vscode#353215](https://github.com/microsoft/vscode/pull/353215)
+
 **[View the page](https://hellodragonb8-pixel.github.io/VS-Code-Status-Icon-Proposal/)**
 
 <img width="2416" height="852" alt="preview" src="https://github.com/user-attachments/assets/89f73a9b-5cac-4dbe-b634-80b08c81b675" />
