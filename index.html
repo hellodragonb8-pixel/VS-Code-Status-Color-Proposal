@@ -64,7 +64,7 @@ ul{list-style:none;margin:10px 0 0;padding:0}li{display:grid;grid-template-colum
 .one{padding-block:28px 30px}.one b{display:block;font-weight:600}.one span{display:block;margin-top:14px}
 .one code{font:500 11px var(--mono);overflow-wrap:anywhere}
 .one .swatches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
-.screenshot{margin:24px 0 0}.screenshot img{display:block;width:100%;height:auto;border-radius:12px}
+.code{margin:14px 0 0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px;overflow-x:auto;font:400 12.5px/1.6 var(--mono);color:var(--ink)}.screenshot{margin:24px 0 0}.screenshot img{display:block;width:100%;height:auto;border-radius:12px}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.cards>div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px 22px}.cards h3{margin:0;font-size:20px}.cards p{margin:6px 0 0;color:var(--muted);font-size:14px}
 @media(max-width:900px){.panel{padding:26px 24px}.story{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;gap:32px 28px}.story>li{grid-row:auto;grid-template-rows:auto auto 1fr}.two,.cards{grid-template-columns:minmax(0,1fr)}.cats,.one{grid-template-columns:repeat(2,minmax(0,1fr))}.cats h4 small{min-height:0}.long{grid-template-columns:repeat(7,minmax(0,1fr))}.vary{padding-block:10px}}
 @media(max-width:560px){.story{grid-template-columns:minmax(0,1fr)}.panel{padding:22px 18px}.s{grid-template-columns:minmax(0,1fr)}.s span{width:calc(50% - 6px)}.v{grid-template-columns:minmax(0,1fr) auto}.v span{grid-column:1/-1;grid-row:2;justify-content:flex-start}.vary{padding-block:8px}.cats,.one{gap:26px 18px}}
@@ -141,6 +141,34 @@ ul{list-style:none;margin:10px 0 0;padding:0}li{display:grid;grid-template-colum
       <li><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><use href="#circle-small-filled"/></svg><span>Read (sessions list)</span></li>
     </ul></div>
   </div>
+  <pre class="code"><code>// Information
+'circle-filled': 'status.info.indicator',            // Unread
+'session-in-progress': 'status.info.indicator',      // Working
+'loading': 'status.info.indicator',                  // Starting, Connecting
+'sync': 'status.info.indicator',                     // Syncing, Refreshing
+// Warning
+'warning': 'status.warning.indicator',               // Warning
+'report-question': 'status.warning.indicator',       // Needs attention
+'account': 'status.warning.indicator',               // Sign-in required
+'clockface': 'status.warning.indicator',             // Pending
+'git-pull-request-error': 'status.warning.indicator',// Failing checks, Conflicts
+'git-pull-request-comment': 'status.warning.indicator', // Unresolved review
+'comment-unresolved': 'status.warning.indicator',    // Unresolved comment
+// Error
+'error': 'status.error.indicator',                   // Failed
+'circle-slash': 'status.error.indicator',            // Cancelled
+'beaker-stop': 'status.error.indicator',             // Couldn't run
+// Success
+'pass-filled': 'status.success.indicator',           // Succeeded
+'debug-connected': 'status.success.indicator',       // Connected
+// Neutral
+'circle': 'status.neutral.indicator',                // Not started
+'history': 'status.neutral.indicator',               // Queued
+'debug-disconnect': 'status.neutral.indicator',      // Offline, Disconnected
+'debug-step-over': 'status.neutral.indicator',       // Skipped
+'stop-circle': 'status.neutral.indicator',           // Stopped
+'question': 'status.neutral.indicator',              // Unknown
+'circle-small-filled': 'status.neutral.indicator',   // Read (sessions list)</code></pre>
   <figure class="screenshot"><img src="screenshots/icons.png" width="1024" height="723" loading="lazy" alt="Status icons grouped by semantic category in light and dark themes"></figure>
   <h3>Semantic colors across four themes</h3>
   <p class="p">Each category uses one token with a value for light, dark, high contrast light, and high contrast dark.</p>
@@ -176,6 +204,11 @@ ul{list-style:none;margin:10px 0 0;padding:0}li{display:grid;grid-template-colum
       <span><i style="background:#9198A1"></i><small>#9198A1<br>High contrast dark</small></span>
     </div></div>
   </div>
+  <pre class="code"><code>'status.info.indicator':    { light: '#0969DA', dark: '#4493F8', hcLight: '#0063D3', hcDark: '#59A4F9' }, // Information
+'status.warning.indicator': { light: '#947100', dark: '#F1C21B', hcLight: '#7A5C00', hcDark: '#FFD370' }, // Warning
+'status.error.indicator':   { light: '#DA1E28', dark: '#FA4D56', hcLight: '#B5200D', hcDark: '#F48771' }, // Error
+'status.success.indicator': { light: '#198038', dark: '#42BE65', hcLight: '#007100', hcDark: '#73C991' }, // Success
+'status.neutral.indicator': { light: '#59636E', dark: '#9198A1', hcLight: '#59636E', hcDark: '#9198A1' }, // Neutral</code></pre>
   <figure class="screenshot"><img src="screenshots/category-and-theme.png" width="1024" height="411" loading="lazy" alt="Semantic status tokens and color values across four themes"></figure>
 </div></section>
 
