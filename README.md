@@ -8,7 +8,7 @@ Related: [microsoft/vscode#353215](https://github.com/microsoft/vscode/pull/3532
 **[Current color system in VS Code](https://hellodragonb8-pixel.github.io/VS-Code-Status-Icon-Proposal/)**
 
 02
-**[Where we can apply status colors](https://hellodragonb8-pixel.github.io/VS-Code-Status-Icon-Proposal/)**
+**[Where we can apply status colors](https://hellodragonb8-pixel.github.io/VS-Code-Status-Icon-Proposal/status-colors-in-vs-code.html)**
 
 
 ## Sessions preview
