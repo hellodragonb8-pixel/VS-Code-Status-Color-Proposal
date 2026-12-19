@@ -1,4 +1,4 @@
-# VS Code Status Icon Proposal
+# VS Code Color Status Proposal
 
 The 2027 status color proposal: 23 Codicons across five semantic categories. Related: [microsoft/vscode#353215](https://github.com/microsoft/vscode/pull/353215)
 
