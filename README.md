@@ -9,10 +9,6 @@ The 2027 status color proposal: 23 Codicons across five semantic categories. Rel
 **[Where we can apply status colors](https://hellodragonb8-pixel.github.io/VS-Code-Status-Icon-Proposal/status-colors-in-vs-code.html)**
 
 
-## Sessions preview
-
-![Sessions status indicators: 2027 draft and recommended colors in light and dark themes](screenshots/sessions-color-status.png)
-
 ## Semantic palette
 
 ![Semantic status tokens and color values across four themes](screenshots/category-and-theme.png)
@@ -97,6 +93,9 @@ The 2027 status color proposal: 23 Codicons across five semantic categories. Rel
 'question': 'status.neutral.indicator',              // Unknown
 'circle-small-filled': 'status.neutral.indicator',   // Read (sessions list)
 ```
+## Sessions preview
+
+![Sessions status indicators: 2027 draft and recommended colors in light and dark themes](screenshots/sessions-color-status.png)
 
 ## Contrast on hover
 
